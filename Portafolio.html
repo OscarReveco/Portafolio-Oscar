@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oscar — Portafolio</title>
+  <meta name="description" content="Portafolio profesional y currículum de Oscar Reveco. HTML, CSS, JavaScript, Bootstrap.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="/Portafolio/static/css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Oscar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto" id="nav-lista">
+          <li class="nav-item"><a class="nav-link active" data-enlace="#home" href="#home">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#about" href="#about">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#services" href="#services">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#clients" href="#clients">Clientes</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#skills" href="#skills">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#education" href="#education">Educación</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#certifications" href="#certifications">Certificaciones</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#experience" href="#experience">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#references" href="#references">Referencias</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#portfolio" href="#portfolio">Portafolio</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#organizations" href="#organizations">Organizaciones</a></li>
+          <li class="nav-item"><a class="nav-link" data-enlace="#contact" href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <header id="home" class="hero bg-light d-flex align-items-center py-5">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-md-7">
+          <h1 class="fw-bold">Hola — soy <span class="text-primary">Oscar Reveco</span></h1>
+          <p class="lead">Desarrollador web • Frontend • Diseño UI • GitHub. Construyo interfaces accesibles y limpias.</p>
+          <p>
+            <a href="#portfolio" class="btn btn-primary me-2">Ver proyectos</a>
+            <a href="#contact" class="btn btn-outline-secondary">Contactarme</a>
+          </p>
+          <ul class="list-unstyled small text-muted mt-3">
+            <li>— Buscando oportunidades en Frontend.</li>
+            <li>— Disponible para prácticas y proyectos freelance.</li>
+          </ul>
+        </div>
+
+        <div class="col-md-5 text-center">
+          <img src="/Portafolio/resources/image/fino.jpg" alt="Foto de perfil" class="img-fluid avatar"
+               onmouseover="hoverThis(this)" onmouseout="unhoverThis(this)">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE MÍ -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2>Sobre mí — Perfil profesional</h2>
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+          <img src="/Portafolio/resources/image/Perfil.jpg" alt="Foto perfil" class="img-fluid rounded-circle mb-3" width="180"
+               onmouseover="hoverThis(this)" onmouseout="unhoverThis(this)">
+        </div>
+        <div class="col-md-8">
+          <p>
+            Soy <strong>Oscar Reveco</strong>, desarrollador enfocado en Frontend y experiencia de usuario.
+            Tengo experiencia en HTML, CSS, JavaScript y frameworks CSS como Bootstrap. Me interesa crear código mantenible, accesible y moderno.
+          </p>
+          <p><strong>Correo:</strong> <a href="mailto:revecooscar6@gmail.com">revecooscar6@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container">
+      <h2>Servicios</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card servicio-card" onmouseover="resaltarItem(this)" onmouseout="restaurarItem(this)">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Desarrollo Frontend</h5>
+              <p class="card-text">Creación de interfaces responsivas, accesibles y optimizadas para todos los dispositivos.</p>
+              <button onclick="mostrarServicio(this)" class="btn btn-sm btn-primary mt-auto">Más información</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card servicio-card" onmouseover="resaltarItem(this)" onmouseout="restaurarItem(this)">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Diseño UI / UX</h5>
+              <p class="card-text">Prototipado y diseño coherente con guías de estilo y principios de usabilidad.</p>
+              <button onclick="mostrarServicio(this)" class="btn btn-sm btn-primary mt-auto">Más información</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card servicio-card" onmouseover="resaltarItem(this)" onmouseout="restaurarItem(this)">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Revisión de código</h5>
+              <p class="card-text">Buenas prácticas, optimización y mejora de rendimiento.</p>
+              <button onclick="mostrarServicio(this)" class="btn btn-sm btn-primary mt-auto">Más información</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section id="clients" class="py-5">
+    <div class="container">
+      <h2>Clientes / Experiencias</h2>
+      <div class="row align-items-center g-3">
+        <div class="col-6 col-md-3 text-center">
+          <img src="/Portafolio/resources/image/ChatGPT Image 28 oct 2025, 10_54_47 a.m..png" alt="Logo cliente 1" class="img-fluid cliente-logo"
+              onmouseover="hoverThis(this)" onmouseout="unhoverThis(this)">
+          <p class="small text-muted mt-2">Proyecto Screen Balance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2>Habilidades</h2>
+      <div class="row g-3">
+        <div class="col-lg-6">
+          <ul class="list-group">
+            <li class="list-group-item d-flex justify-content-between align-items-center"
+                onmouseover="resaltarItem(this)" onmouseout="restaurarItem(this)">
+              HTML & CSS
+              <span class="badge bg-primary rounded-pill">Avanzado</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center"
+                onmouseover="resaltarItem(this)" onmouseout="restaurarItem(this)">
+              JavaScript (vanilla)
+              <span class="badge bg-primary rounded-pill">Intermedio</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center"
+                onmouseover="resaltarItem(this)" onmouseout="restaurarItem(this)">
+              Bootstrap / Responsive
+              <span class="badge bg-primary rounded-pill">Intermedio</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-lg-6">
+          <label for="skill-remove" class="form-label">Acciones sobre la lista de habilidades</label>
+          <select id="skill-remove" class="form-select" onchange="filtrarSkills(this)">
+            <option value="">Seleccionar acción</option>
+            <option value="remove-first">Remover primer skill (demo)</option>
+            <option value="reset">Restablecer lista (demo)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCACIÓN -->
+<section id="education" class="py-5">
+  <div class="container">
+    <div class="d-flex align-items-center mb-4">
+      <h2 class="me-3 mb-0">Educación</h2>
+      <img src="/Portafolio/resources/image/n-vvh.png" 
+          alt="Icono de educación" 
+          class="img-fluid rounded-circle shadow-sm"
+          width="80" height="80"
+          onmouseover="hoverThis(this)" onmouseout="unhoverThis(this)">
+    </div>
+
+    <div class="row">
+      <div class="col-md-12">
+        <div class="mb-3">
+          <h5>Liceo Vate Vicente Huidobro</h5>
+          <small class="text-muted">2021 — 2025</small>
+          <p>Estudiante con formación en tecnología, informática y desarrollo web.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- CERTIFICACIONES -->
+  <section id="certifications" class="py-5 bg-light">
+    <div class="container">
+      <h2>Certificaciones</h2>
+      <ul class="list-group">
+        <li class="list-group-item">
+          <strong>Curso de HTML y CSS</strong> — Plataforma Educativa — <small>Junio 2024</small>
+        </li>
+        <li class="list-group-item">
+          <strong>JavaScript Básico</strong> — Plataforma Educativa — <small>Noviembre 2024</small>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section id="experience" class="py-5">
+    <div class="container">
+      <h2>Experiencia</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card" onmouseover="cardHover(this)" onmouseout="cardUnhover(this)">
+            <div class="card-body">
+              <h5 class="card-title">Prácticas — Empresa Ejemplo</h5>
+              <p class="card-text">Participación en desarrollo web, revisión de código y soporte técnico.</p>
+              <button class="btn btn-sm btn-danger" onclick="removerElemento(this)">Remover (demo)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFERENCIAS -->
+  <section id="references" class="py-5 bg-light">
+    <div class="container">
+      <h2>Referencias</h2>
+      <p class="mb-1">Profesor: <strong>Dany Hernández</strong> — Liceo Vate Vicente Huidobro</p>
+      <p class="small text-muted">(“Disponible a solicitud”)</p>
+    </div>
+  </section>
+
+  <!-- ORGANIZACIONES -->
+  <section id="organizations" class="py-5 bg-light">
+    <div class="container">
+      <h2>Organizaciones</h2>
+      <ul>
+        <li>Centro de Alumnos — Rol: Representante — 2021</li>
+        <li>Club de Programación — Miembro activo — 2025</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>Correo: <a href="mailto:revecooscar6@gmail.com" class="link-light">revecooscar6@gmail.com</a></p>
+
+      <form id="contact-form" onsubmit="enviarFormulario(event)">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input id="nombre" class="form-control" type="text" required>
+          </div>
+          <div class="col-md-4">
+            <label for="email" class="form-label">Correo</label>
+            <input id="email" class="form-control" type="email" required>
+          </div>
+          <div class="col-md-4">
+            <label for="asunto" class="form-label">Asunto</label>
+            <input id="asunto" class="form-control" type="text">
+          </div>
+          <div class="col-12">
+            <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea id="mensaje" class="form-control" rows="4" required></textarea>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-success" type="submit">Enviar mensaje (demo)</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-0">© <span id="anio"></span> Oscar — <a href="https://github.com/tu-usuario" target="_blank">GitHub</a></p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/Portafolio/static/js/script.js"></script>
+
+  <!-- MODAL DE SERVICIO -->
+<div class="modal fade" id="modalServicio" tabindex="-1" aria-labelledby="modalServicioLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalServicioLabel">Detalle del servicio</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p id="modalServicioTexto">Cargando información...</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
